@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Tecnologia conectando salud, educacion y comunicacion</title>
+  <desc id="desc">Ilustracion moderna de una computadora conectada con iconos de salud, educacion, mensajes y datos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8fbff"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="44" fill="url(#bg)"/>
+  <circle cx="156" cy="132" r="58" fill="#a7f3d0"/>
+  <circle cx="772" cy="116" r="74" fill="#bfdbfe"/>
+  <circle cx="760" cy="492" r="92" fill="#fed7aa"/>
+  <path d="M178 311h544" stroke="#94a3b8" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 24"/>
+  <path d="M450 144v330" stroke="#94a3b8" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 24"/>
+  <rect x="260" y="178" width="380" height="252" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="8"/>
+  <rect x="292" y="212" width="316" height="170" rx="18" fill="url(#screen)"/>
+  <rect x="382" y="434" width="136" height="30" rx="10" fill="#cbd5e1"/>
+  <rect x="330" y="464" width="240" height="34" rx="17" fill="#ffffff" stroke="#cbd5e1" stroke-width="8"/>
+  <circle cx="226" cy="312" r="70" fill="#ffffff" stroke="#14b8a6" stroke-width="8"/>
+  <path d="M226 274v76M188 312h76" stroke="#14b8a6" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="674" cy="312" r="70" fill="#ffffff" stroke="#2563eb" stroke-width="8"/>
+  <path d="M640 294h68M640 320h44M640 346h58" stroke="#2563eb" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="450" cy="96" r="70" fill="#ffffff" stroke="#f97316" stroke-width="8"/>
+  <path d="M418 100l22 22 44-52" fill="none" stroke="#f97316" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="450" cy="528" r="70" fill="#ffffff" stroke="#7c3aed" stroke-width="8"/>
+  <path d="M412 506h76M412 532h76M412 558h48" stroke="#7c3aed" stroke-width="14" stroke-linecap="round"/>
+</svg>
